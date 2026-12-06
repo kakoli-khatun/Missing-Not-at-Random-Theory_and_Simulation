@@ -12,7 +12,6 @@ This study investigates:
 
 - Complete Case estimation under MNAR mechanisms
 - Inverse Probability Weighting
-- Correctly specified and misspecified weight models
 - Correctly specified and misspecified outcome models
 - The role of a latent variable in the missingness and outcome mechanisms
 - Finite-sample estimator performance
