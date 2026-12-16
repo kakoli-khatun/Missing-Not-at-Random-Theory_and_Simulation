@@ -171,7 +171,6 @@ Estimator performance is evaluated using:
 - Empirical standard deviation
 - Mean squared error (MSE)
 - Average missingness rate
-- Performance across different sample sizes
 
 ---
 
