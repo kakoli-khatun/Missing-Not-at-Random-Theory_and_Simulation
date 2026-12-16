@@ -185,7 +185,7 @@ The code includes:
 - Generation of missingness indicators
 - Complete Case estimation
 - IPW estimation
-- Correctly specified and misspecified models
+- Correctly specified
 - Monte Carlo replication
 - Calculation of bias, empirical standard deviation, and MSE
 
