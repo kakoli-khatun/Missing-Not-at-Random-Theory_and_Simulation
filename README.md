@@ -1,6 +1,6 @@
 # Missing-Not-at-Random-Theory_and_Simulation
 
-This repository contains a theoretical and simulation-based investigation of statistical estimation under **Missing Not at Random (MNAR)** mechanisms.
+This repository contains a simulation-based investigation of statistical estimation under **Missing Not at Random (MNAR)** mechanisms.
 
 The project focuses on **Complete Case (CC)** and **Inverse Probability Weighting (IPW)** methods under several missing-data settings involving a binary covariate X, a binary outcome Y, an observation indicator R, and an additional binary latent variable U.
 
@@ -16,9 +16,9 @@ This study investigates:
 - Correctly specified and misspecified outcome models
 - The role of a latent variable in the missingness and outcome mechanisms
 - Finite-sample estimator performance
-- Large-sample properties of the estimators
+- Large-sample properties of the estimators (later)
 
-The theoretical component includes investigation of estimator consistency and convergence. Detailed unpublished theoretical derivations are maintained separately from this public repository.
+The theoretical component would include investigation of estimator consistency and convergence.
 
 ---
 
