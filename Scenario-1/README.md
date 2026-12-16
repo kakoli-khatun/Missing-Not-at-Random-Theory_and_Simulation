@@ -151,10 +151,3 @@ The simulation is implemented in R and includes:
 - calculation of estimator performance measures.
 
 Fixed random seeds are used where appropriate to support reproducibility.
-
-
-The `simulation/` directory contains the R code for the Complete Case and
-IPW analyses.
-
-The `results/` directory contains selected numerical summaries from the
-Monte Carlo experiments.
