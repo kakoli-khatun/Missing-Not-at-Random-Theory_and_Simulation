@@ -122,8 +122,6 @@ mu_i = P(Y_i = 1 | X_i)
 Z_i = (1, X_i)'
 ```
 
-The theoretical component investigates the large-sample behavior of the Complete Case estimator under the different missingness mechanisms.
-
 ### Inverse Probability Weighting
 
 Inverse Probability Weighting adjusts the estimating equation using the probability that an observation is observed.
@@ -221,5 +219,3 @@ Each scenario contains a separate README describing the statistical setup and th
 **Work in progress**
 
 This repository contains ongoing methodological and simulation research. The public repository presents the statistical framework, computational implementation, and selected simulation results.
-
-Detailed unpublished theoretical derivations are maintained separately and may be added after further development of the research.
