@@ -218,4 +218,4 @@ Each scenario contains a separate README describing the statistical setup and th
 
 **Work in progress**
 
-This repository contains ongoing methodological and simulation research. The public repository presents the statistical framework, computational implementation, and selected simulation results.
+This repository contains ongoing methodological and simulation research. The public repository presents the statistical framework, computational implementation.
