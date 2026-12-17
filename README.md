@@ -2,7 +2,7 @@
 
 This repository contains a simulation-based investigation of statistical estimation under **Missing Not at Random (MNAR)** mechanisms.
 
-The project focuses on **Complete Case (CC)** and **Inverse Probability Weighting (IPW)** methods under several missing-data settings involving a binary covariate X, a binary outcome Y, an observation indicator R, and an additional binary latent variable U.
+The project focuses on **Complete Case (CC)** and **Inverse Probability Weighting (IPW)** methods under several missing-data settings involving a binary covariate X, a binary outcome Y, an observation indicator R (R = 1 indicates that X is observed, and X is missing when R = 0.), and an additional binary latent variable U.
 
 The goal is to connect statistical theory with reproducible Monte Carlo simulation and investigate estimator behavior under correctly specified and misspecified models.
 
