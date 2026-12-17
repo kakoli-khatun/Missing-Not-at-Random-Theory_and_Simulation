@@ -146,15 +146,6 @@ Z_i = (1, X_i)'
 
 This comparison is used to investigate the consequences of omitting U from the observation-probability model.
 
-The work includes:
-
-- formulation of the Complete Case and IPW estimating equations;
-- investigation of the corresponding population estimating equations;
-- consistency and convergence arguments; and
-- comparison of correctly specified and misspecified weight models.
-
-Detailed unpublished mathematical derivations are maintained separately from the public repository.
-
 ## Monte Carlo Simulation
 
 Monte Carlo simulations are used to evaluate the finite-sample behavior of the estimators.
