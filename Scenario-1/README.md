@@ -105,17 +105,6 @@ where:
 ```text
 Z_i = (1, X_i)'
 ```
-
-The work includes:
-
-- formulation of the estimating equations;
-- investigation of the corresponding population estimating equations;
-- consistency and convergence arguments; and
-- comparison of the theoretical behavior of CC and IPW.
-
-Detailed unpublished mathematical derivations are maintained separately
-from the public repository.
-
 ## Monte Carlo Simulation
 
 Monte Carlo simulations are used to examine the finite-sample behavior of
