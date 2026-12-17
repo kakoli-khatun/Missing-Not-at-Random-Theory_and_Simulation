@@ -90,8 +90,6 @@ Z_i = (1, X_i)'
 
 Only observations with R_i = 1 contribute to the estimating equation.
 
-The theoretical component investigates the behavior of the Complete Case estimator when the missingness mechanism depends on both X and U, while the outcome depends only on X.
-
 ## Inverse Probability Weighting
 
 Two IPW specifications are considered in this scenario.
@@ -147,10 +145,6 @@ Z_i = (1, X_i)'
 ```
 
 This comparison is used to investigate the consequences of omitting U from the observation-probability model.
-
-## Theoretical Investigation
-
-The theoretical component investigates the estimating equations and large-sample behavior of the Complete Case and IPW estimators under this missingness mechanism.
 
 The work includes:
 
