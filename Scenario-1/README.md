@@ -5,7 +5,7 @@
 Scenario 1 considers the basic setting in which both the probability of
 observation and the binary outcome depend on the covariate X.
 
-This scenario serves as a baseline for investigating the theoretical and
+This scenario serves as a baseline for investigating the
 finite-sample behavior of Complete Case (CC) and Inverse Probability
 Weighting (IPW) estimators.
 
@@ -78,10 +78,6 @@ Z_i = (1, X_i)'
 
 Only observations with R_i = 1 contribute to the estimating equation.
 
-The theoretical component of this study investigates the large-sample
-behavior and consistency of the Complete Case estimator under this
-missingness mechanism.
-
 ## Inverse Probability Weighting
 
 Inverse Probability Weighting accounts for the observation mechanism by
@@ -109,11 +105,6 @@ where:
 ```text
 Z_i = (1, X_i)'
 ```
-
-## Theoretical Investigation
-
-The theoretical component investigates the estimating equations and
-large-sample properties of the Complete Case and IPW estimators.
 
 The work includes:
 
