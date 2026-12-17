@@ -183,17 +183,6 @@ Z_i = (1, X_i)'
 ```
 
 This setting allows the consequences of model misspecification to be investigated when U is involved in both the true missingness mechanism and the true outcome model.
-
-The work includes:
-
-- formulation of Complete Case and IPW estimating equations;
-- investigation of population estimating equations;
-- consistency and convergence arguments;
-- comparison of correctly specified and misspecified outcome models; and
-- comparison of correctly specified and misspecified weight models.
-
-Detailed unpublished mathematical derivations are maintained separately from the public repository.
-
 ## Monte Carlo Simulation
 
 Monte Carlo simulations are used to investigate the finite-sample performance of the estimators under the different model specifications.
