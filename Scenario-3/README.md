@@ -184,10 +184,6 @@ Z_i = (1, X_i)'
 
 This setting allows the consequences of model misspecification to be investigated when U is involved in both the true missingness mechanism and the true outcome model.
 
-## Theoretical Investigation
-
-The theoretical component investigates the estimating equations and large-sample behavior of the estimators under the different model specifications.
-
 The work includes:
 
 - formulation of Complete Case and IPW estimating equations;
